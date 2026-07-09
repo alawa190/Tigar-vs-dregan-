@@ -1,0 +1,6 @@
+{
+  "name": "Dragon vs Tiger",
+  "description": "An interactive, realistic Dragon vs Tiger card game with live-style chip betting, authentic card flips, and bead road statistics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
